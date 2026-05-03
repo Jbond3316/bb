@@ -79,6 +79,31 @@ your-trading-system/
 5. Open the session with `output_style: terse` and the `alerts` plugin
    enabled — both are wired up in `.trading/settings.json`.
 
+## Optional audio challenge dependency
+
+This scaffold does not include audio challenge automation, but any external
+captcha or browser workflow that decodes audio challenges must have FFmpeg on
+`PATH`. The Python error below means `ffprobe` is missing or not visible to the
+process:
+
+```text
+Exception: Audio challenge failed: [Errno 2] No such file or directory: 'ffprobe'
+```
+
+Install FFmpeg and verify both tools are available:
+
+```bash
+ffprobe -version
+ffmpeg -version
+```
+
+Common installs:
+
+```bash
+sudo apt-get update && sudo apt-get install -y ffmpeg
+brew install ffmpeg
+```
+
 ## Ground rules
 
 - Every trade has a hard stop. No exceptions.
