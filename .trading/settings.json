@@ -1,0 +1,49 @@
+{
+  "$schema": "https://example.invalid/trading-settings.schema.json",
+  "version": 1,
+  "model": {
+    "default": "claude-opus-4",
+    "fast": "claude-haiku-4",
+    "temperature": 0.1,
+    "max_tokens": 4000
+  },
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Grep(**)",
+      "Glob(**)",
+      "Shell(./.trading/hooks/*)",
+      "WebSearch(*)",
+      "WebFetch(https://*)"
+    ],
+    "deny": [
+      "Shell(rm -rf *)",
+      "Shell(git push --force*)",
+      "Write(RISK.md)",
+      "Write(RISK.local.md)",
+      "Write(broker.json)"
+    ]
+  },
+  "hooks": {
+    "pre_market": ".trading/hooks/PreMarket.sh",
+    "post_trade": ".trading/hooks/PostTrade.sh",
+    "end_of_day": ".trading/hooks/EndOfDay.sh"
+  },
+  "risk_registry": {
+    "sources": ["RISK.md", "RISK.local.md"],
+    "merge_policy": "stricter-wins"
+  },
+  "output_style": "terse",
+  "plugins": {
+    "enabled": ["alerts"]
+  },
+  "statusline": ".trading/statusline",
+  "agents": {
+    "market-researcher": ".trading/agents/market-researcher.md",
+    "risk-manager": ".trading/agents/risk-manager.md",
+    "journal-analyzer": ".trading/agents/journal-analyzer.md"
+  },
+  "skills_dir": ".trading/skills",
+  "commands_dir": ".trading/commands",
+  "rules_dir": ".trading/rules"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "alerts",
+  "version": "0.1.0",
+  "description": "First-class trading extension. Wires price alerts, an economic calendar, and broker integrations into the trading system.",
+  "entry": "./index.md",
+  "capabilities": [
+    "price-alerts",
+    "economic-calendar",
+    "broker-bridge"
+  ],
+  "permissions": {
+    "network": ["https://calendar.example.invalid", "https://alerts.example.invalid"],
+    "files": {
+      "read": [".trading/state/**", ".trading/rules/**", "broker.json"],
+      "write": [".trading/state/**", ".trading/logs/**"]
+    }
+  },
+  "settings": {
+    "alert_webhook_env": "ALERT_WEBHOOK_URL",
+    "calendar_poll_minutes": 15,
+    "respect_blackout_windows": true
+  }
+}

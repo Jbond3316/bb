@@ -1,0 +1,30 @@
+# API keys and local files
+*.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Personal, non-committed config
+RISK.local.md
+.trading/settings.local.json
+.trading/**/*.local.*
+
+# Broker artifacts and state
+broker.json.bak
+.trading/state/
+.trading/journal/
+.trading/logs/
+.trading/cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / node dev leftovers if tools are added later
+__pycache__/
+*.pyc
+node_modules/
