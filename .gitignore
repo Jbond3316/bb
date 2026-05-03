@@ -1,0 +1,8 @@
+RISK.local.md
+broker.json
+.claude/settings.local.json
+.trading/state/*
+!.trading/state/.gitkeep
+.trading/journal/*
+!.trading/journal/.gitkeep
+*.log

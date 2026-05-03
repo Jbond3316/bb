@@ -1,0 +1,24 @@
+{
+  "model": "default",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write(.trading/state/**)",
+      "Write(.trading/journal/**)",
+      "Bash(.trading/hooks/PreMarket.sh)",
+      "Bash(.trading/hooks/PostTrade.sh)",
+      "Bash(.trading/hooks/EndOfDay.sh)"
+    ],
+    "deny": [
+      "Bash(curl *broker*)",
+      "Bash(*order*)",
+      "Bash(*trade*)"
+    ]
+  },
+  "trading": {
+    "mode": "paper",
+    "riskPolicy": "RISK.md",
+    "localRiskPolicy": "RISK.local.md",
+    "brokerConfig": "broker.json"
+  }
+}

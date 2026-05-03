@@ -1,0 +1,21 @@
+# Local Risk Overrides
+
+Copy this file to `RISK.local.md` for personal limits. The local file is
+gitignored and must not contain broker credentials.
+
+Use this only to make risk stricter than `RISK.md` unless you are operating a
+separately reviewed live-trading process.
+
+## Personal limits
+
+- Maximum account risk per trade:
+- Maximum daily loss:
+- Markets allowed:
+- Markets excluded:
+- Instruments on cooldown:
+
+## Manual confirmations required
+
+- Confirm account equity before sizing.
+- Confirm broker buying power and margin impact manually.
+- Confirm all orders in the broker UI; agents must not submit live orders.

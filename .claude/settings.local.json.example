@@ -1,0 +1,8 @@
+{
+  "mode": "paper",
+  "account_equity": 100000,
+  "markets": ["equities", "forex"],
+  "timezone": "UTC",
+  "max_alerts_per_session": 10,
+  "broker_config_path": "broker.json"
+}

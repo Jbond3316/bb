@@ -1,0 +1,16 @@
+{
+  "mode": "paper",
+  "provider": "replace-with-broker-name",
+  "base_url": "https://paper-api.example.com",
+  "account_id_env": "BROKER_ACCOUNT_ID",
+  "api_key_env": "BROKER_API_KEY",
+  "api_secret_env": "BROKER_API_SECRET",
+  "order_submission": {
+    "enabled": false,
+    "requires_human_confirmation": true
+  },
+  "market_data": {
+    "provider": "replace-with-data-provider",
+    "api_key_env": "MARKET_DATA_API_KEY"
+  }
+}
