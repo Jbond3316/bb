@@ -5,10 +5,10 @@
   "brokers": {
     "paper": {
       "kind": "paper",
-      "base_url": "https://paper-api.example.invalid",
-      "api_key_env": "PAPER_API_KEY",
-      "api_secret_env": "PAPER_API_SECRET",
-      "account_id_env": "PAPER_ACCOUNT_ID",
+      "base_url": "https://paper-api.alpaca.markets/v2",
+      "api_key_env": "PK3ZKDONUIVO46TMMXJZX2BQNZ",
+      "api_secret_env": "48nFwysgzjxBC4Hm3LBrsG5dBRdoo8wj3iHgWuxA2A3Y",
+      "account_id_env": "PA3VC1NF1VF1",
       "data_feed": "iex",
       "default_tif": "day",
       "extended_hours": false
