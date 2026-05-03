@@ -1,0 +1,38 @@
+{
+  "$schema": "https://example.invalid/broker.schema.json",
+  "version": 1,
+  "active": "paper",
+  "brokers": {
+    "paper": {
+      "kind": "paper",
+      "base_url": "https://paper-api.example.invalid",
+      "api_key_env": "PAPER_API_KEY",
+      "api_secret_env": "PAPER_API_SECRET",
+      "account_id_env": "PAPER_ACCOUNT_ID",
+      "data_feed": "iex",
+      "default_tif": "day",
+      "extended_hours": false
+    },
+    "live": {
+      "kind": "live",
+      "base_url": "https://api.example.invalid",
+      "api_key_env": "LIVE_API_KEY",
+      "api_secret_env": "LIVE_API_SECRET",
+      "account_id_env": "LIVE_ACCOUNT_ID",
+      "data_feed": "sip",
+      "default_tif": "day",
+      "extended_hours": false,
+      "confirm_before_send": true
+    }
+  },
+  "rate_limits": {
+    "orders_per_minute": 60,
+    "market_data_per_second": 10
+  },
+  "safeties": {
+    "max_order_notional_usd": 25000,
+    "max_shares_per_order": 5000,
+    "reject_if_missing_stop": true,
+    "reject_outside_regular_hours": true
+  }
+}

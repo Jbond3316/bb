@@ -1,0 +1,14 @@
+# Live trading dashboard config for the status line.
+# Format: one segment per line. Segments are rendered left-to-right,
+# separated by ` │ `. Tokens in {braces} are expanded at render time.
+
+mode={broker.active}                    # paper | live
+clock={now:HH:mm:ss} UTC
+regime={state.regime}                   # risk-on | risk-off | chop
+spy={state.indices.SPY.change_pct:+0.2f}%
+qqq={state.indices.QQQ.change_pct:+0.2f}%
+vix={state.vix.level:0.2f} ({state.vix.delta:+0.2f})
+pos=open:{positions.count}  risk:{positions.open_risk_R:+0.2f}R
+pnl=day:{summary.R:+0.2f}R  w:{summary.wins}/l:{summary.losses}
+limit={limits.remaining_R:+0.2f}R       # R remaining before daily stop
+blackout={calendar.in_blackout?Y:N}
